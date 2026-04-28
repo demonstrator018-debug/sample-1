@@ -1,0 +1,37 @@
+button{
+    background-color: gray;
+    max-width: 200px;
+    transition: 1.5s;
+    border: none;
+    border-radius: 7px;
+}
+button:hover{
+    background-color: black;
+    color: white;
+}
+.button-transition{
+    display: flex;
+    justify-content: center;
+}
+.ball{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    border: none;
+    border-radius: 50%;
+    
+
+}
+@keyframes bounce{
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform: translateY(100px);
+    }
+    
+
+}
+.ball{
+    animation: bounce 2s infinite alternate;
+}
